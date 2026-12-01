@@ -1843,37 +1843,37 @@
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/</Key>
+        <Key>creativemusic/</Key>
         <Size>0</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/aria_math.ogg</Key>
+        <Key>creativemusic/aria_math.ogg</Key>
         <Size>3935087</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/dreiton.ogg</Key>
+        <Key>creativemusic/dreiton.ogg</Key>
         <Size>6395784</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/blind_spots.ogg</Key>
+        <Key>creativemusic/blind_spots.ogg</Key>
         <Size>4044890</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/haunt_muskie.ogg</Key>
+        <Key>creativemusic/haunt_muskie.ogg</Key>
         <Size>4002465</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/biome_fest.ogg</Key>
+        <Key>creativemusic/biome_fest.ogg</Key>
         <Size>4601385</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
     <Contents>
-        <Key>newmusic/creative/taswell.ogg</Key>
+        <Key>creativemusic/taswell.ogg</Key>
         <Size>5897513</Size>
         <StorageClass>STANDARD</StorageClass>
     </Contents>
